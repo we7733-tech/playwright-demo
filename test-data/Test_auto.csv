@@ -1,0 +1,6 @@
+Case ID,測試模組,測試項目,測試帳號,測試密碼,預期結果
+TC-001,一、UI & 版面檢驗,1. 檢查整體 Layout,,,需與 Mockup 保持一致
+TC-003,二、輸入框驗證,1. 邊界測試,a,secret_sauce,Epic sadface: Username and password do not match
+TC-008,三、功能測試,1. 正常登入,ENV_USER,ENV_PASS,可以正常登入
+TC-009,三、功能測試,2. 用戶名跟密碼錯誤,wrong_user,wrong_123,Epic sadface: Username and password do not match
+TC-010,三、功能測試,3. 用戶名跟密碼為空值,,,Epic sadface: Username is required
